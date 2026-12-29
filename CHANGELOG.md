@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/heraldry` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-29
+
+### Added
+
+- `Svg\Style::Hatching`, the last argument of `Svg\SvgRenderer`: the arms drawn in heraldic hatching, each metal and
+  colour in its pattern of lines or dots, in one ink on white, for a print in black and white or a reader who does not
+  tell the colours apart. The drawings in colours are unchanged.
+
+### Changed
+
+- The development requirements take `phil/svg-sanitizer` 0.2, the minor version published on 2026-12-18, and no earlier
+  one.
 
 ## 0.1.1-alpha - 2026-11-20
 
